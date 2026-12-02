@@ -519,7 +519,7 @@
     "cc-multibakery-additions": {
         "metadataCCMod": {
             "id": "cc-multibakery-additions",
-            "version": "0.13.2",
+            "version": "0.14.0",
             "title": {
                 "en_US": "Multibakery Additions",
                 "de_DE": "Multibakery Additions",
@@ -561,16 +561,22 @@
         "installation": [
             {
                 "type": "zip",
-                "url": "https://github.com/XenonA7/cc-multibakery-additions/archive/refs/tags/0.13.2.zip",
-                "source": "cc-multibakery-additions-0.13.2",
+                "url": "https://github.com/XenonA7/cc-multibakery-additions/archive/refs/tags/0.14.0.zip",
+                "source": "cc-multibakery-additions-0.14.0",
                 "hash": {
-                    "sha256": "7bc4dd3abc966123bca513d16a9b8eb11f18601b74a3d23c0f9725574a3ef0ff"
+                    "sha256": "4ac170d0b9c31ceac0895ee9c6791cf5f9a936880737c63e9ed7c5c89a379cb9"
                 }
             }
         ],
-        "stars": 0,
-        "lastUpdateTimestamp": 1795275412000,
+        "stars": 1,
+        "lastUpdateTimestamp": 1796175846000,
         "releasePages": [
+            {
+                "body": "## 0.14.0 (12/01/2026)\r\n### New Content\r\n- Completed map: co-op-dng/nw/g/room-nw7\r\n- Added ability to sit on table in mba-lobby if XPC is installed and if playing as Triblader2/3/4/5 (singleplayer only)\r\n### Changes\r\n- Deleted unused file \"mba-lobby - Copy.json\"\r\n- Added BounceBlock base tiles to map tileset co-op-dungeon-outer\r\n- Desaturated the WavePushPullBlock sprite in map style co-op-outer\r\n- Added moving shadow under extendable OLP in map intro-rooms.room-2\r\n- Added jump platform on the left side of g.room-nw2 to handle unintended method of passing through a moving SlidingP\r\n### Fixes\r\n- Fixed missing water tiles behind chest platform in map g.room-nw4\r\n- Fixed missing collision for d1 building in map g.room-nw5\r\n- Fixed layering issues on backside of d1 building in map g.room-nw5",
+                "version": "0.14.0",
+                "timestamp": 1796175846000,
+                "url": "https://github.com/XenonA7/cc-multibakery-additions/releases/tag/0.14.0"
+            },
             {
                 "body": "## 0.13.2 (11/21/2026)\r\n### New Content\r\n- Added map: co-op-dng/nw/g/room-nw7 (incomplete)",
                 "version": "0.13.2",
