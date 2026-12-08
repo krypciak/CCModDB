@@ -519,7 +519,7 @@
     "cc-multibakery-additions": {
         "metadataCCMod": {
             "id": "cc-multibakery-additions",
-            "version": "0.15.0",
+            "version": "0.15.1",
             "title": {
                 "en_US": "Multibakery Additions",
                 "de_DE": "Multibakery Additions",
@@ -561,16 +561,22 @@
         "installation": [
             {
                 "type": "zip",
-                "url": "https://github.com/XenonA7/cc-multibakery-additions/archive/refs/tags/0.15.0.zip",
-                "source": "cc-multibakery-additions-0.15.0",
+                "url": "https://github.com/XenonA7/cc-multibakery-additions/archive/refs/tags/0.15.1.zip",
+                "source": "cc-multibakery-additions-0.15.1",
                 "hash": {
-                    "sha256": "4cae1d451b039a1569e82d6e19714f65e20434c9942b6b37e037bfcc3a891de6"
+                    "sha256": "49ca78ac346600ec714003a9c397828d8b29300e36fb0fe6764f8b5e200567d1"
                 }
             }
         ],
         "stars": 1,
-        "lastUpdateTimestamp": 1796457859000,
+        "lastUpdateTimestamp": 1796700029000,
         "releasePages": [
+            {
+                "body": "## 0.15.1 (12/07/2026)\r\n### New Content\r\n- Completed functionality for map co-op-dng/nw/g/room-nw9 (not decorated)\r\n### Changes\r\n- Deleted maps room-nw1-OLD.json and room-nw4-OLD.json\r\n- The DynamicPlatform in map g.room-nw8 now moves slightly faster\r\n- Added a ScalableProp test to the MBA dev room",
+                "version": "0.15.1",
+                "timestamp": 1796700029000,
+                "url": "https://github.com/XenonA7/cc-multibakery-additions/releases/tag/0.15.1"
+            },
             {
                 "body": "## 0.15.0 (12/05/2026)\r\n### New Content\r\n- Added map: co-op-dng/nw/g/room-nw8\r\n- Added map: co-op-dng/nw/g/room-nw9 (incomplete)\r\n### Changes\r\n- Overhauled AntiCompressor layout in map g.room-nw7\r\n- Changed door d3 in map g.room-nw4 to use unlock condition maps.coOpDng/nw/g/roomNw5.d2Unlock\r\n- Fixed door unlock WAIT delay in map g.room-nw7 event bounceDone\r\n### Fixes\r\n- Fixed a GlowingLine being on a wrong elevation level in maps g.room-nw2 and g.room-nw3",
                 "version": "0.15.0",
